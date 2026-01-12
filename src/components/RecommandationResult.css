@@ -1,0 +1,38 @@
+.recommendation-result {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  border-top: 1px solid rgb(226, 226, 226);
+}
+
+.recommendation-item {
+  margin-top: 30px;
+  width: 120px;
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: rgba(100, 100, 100, 0.2) 0px 0px 29px 0px;
+}
+
+.item-image {
+  width: 90%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.item-category {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.item-name {
+  margin-top: 10px;
+}
+
+.item-info {
+  font-size: 14px;
+  color: #888;
+  padding: 5px;
+}

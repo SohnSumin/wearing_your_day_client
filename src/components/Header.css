@@ -1,0 +1,36 @@
+.Header {
+  display: flex;
+  align-items: center;
+
+  padding: 20px 0px;
+  border-bottom: 1px solid rgb(226, 226, 226);
+}
+
+.Header > div {
+  display: flex;
+  align-items: center;
+}
+
+.Header .logo-img {
+  width: 100px;
+  height: auto;
+}
+
+.Header .header_center {
+  width: 50%;
+  justify-content: center;
+}
+/* justify-content: 콘텐츠 항목 사이와 주위에 공간을 분배하는 방법을 정의 */
+/* center : flex로 지정한 간격의 중앙 */
+/* flex-start : flex로 지정한 곳의 시작지점 */
+/* flex-end : flex로 지정한 곳의 끝지점 */
+
+.Header .header_left {
+  width: 25%;
+  justify-content: flex-start;
+}
+
+.Header .header_right {
+  width: 25%;
+  justify-content: flex-end;
+}

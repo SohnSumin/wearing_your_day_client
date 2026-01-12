@@ -1,0 +1,35 @@
+.recommand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  border-top: 1px solid rgb(226, 226, 226);
+  margin-bottom: 50px;
+}
+
+.text {
+  font-weight: bold;
+  color: rgb(100, 100, 100);
+  margin-bottom: 10px;
+}
+
+.situation_list {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.situations {
+  display: flex;
+  gap: 5px;
+  margin: 5px;
+}
+
+.recommand button {
+  width: 80%;
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 20px;
+  box-shadow: rgba(100, 100, 100, 0.2) 0px 0px 29px 0px;
+}

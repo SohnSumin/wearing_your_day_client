@@ -1,0 +1,20 @@
+.Button {
+  background-color: rgb(86, 158, 124);
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 18px;
+  white-space: nowrap;
+  color: rgb(255, 247, 228);
+}
+
+.Button_POSITIVE {
+  background-color: rgb(100, 201, 100);
+  color: white;
+}
+
+.Button_NEGATIVE {
+  background-color: rgb(253, 86, 95);
+  color: white;
+}

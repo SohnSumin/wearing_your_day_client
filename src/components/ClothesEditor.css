@@ -1,0 +1,93 @@
+::placeholder {
+  color: rgb(100, 100, 100);
+}
+
+.edit-container {
+  background-color: #fff7e6;
+  min-height: 50vh;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.input {
+  width: 50%;
+  padding: 15px;
+  border: none;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.category-form {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  color: rgb(100, 100, 100);
+  gap: 40px;
+  padding: 15px;
+  flex: 1;
+  border-radius: 3px;
+}
+
+.image-size {
+  display: flex;
+  gap: 10px;
+  color: rgb(100, 100, 100);
+}
+
+.name-maker {
+  display: flex;
+  gap: 10px;
+  color: rgb(100, 100, 100);
+}
+
+.input.name {
+  flex: 2;
+}
+
+.season-form {
+  display: flex;
+  width: 100%;
+}
+
+.season-option {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background-color: white;
+  color: rgb(100, 100, 100);
+  padding: 15px;
+  flex: 1;
+  justify-content: center;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.style-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: white;
+  color: rgb(100, 100, 100);
+  padding: 15px;
+  flex: 1;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.style-option {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  font-size: 14px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}

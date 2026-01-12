@@ -1,0 +1,75 @@
+::placeholder {
+  color: rgb(100, 100, 100);
+}
+
+.register-container {
+  background-color: #fff7e6;
+  min-height: 50vh;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 80;
+}
+
+.input-register {
+  display: flex;
+  padding: 15px;
+  border: none;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.row.name-gender {
+  display: flex;
+  gap: 10px;
+  color: rgb(100, 100, 100);
+}
+
+.gender-option {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background-color: white;
+  padding: 15px;
+  flex: 1;
+  justify-content: center;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.row.weight-height {
+  display: flex;
+  gap: 10px;
+}
+
+.input.weight,
+.input.height {
+  flex: 1;
+  min-width: 0; /* 줄바꿈 방지 */
+}
+
+.style-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: white;
+  color: rgb(100, 100, 100);
+  padding: 15px;
+  flex: 1;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.style-option {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}

@@ -1,0 +1,61 @@
+.weather-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 30px auto 30px auto;
+  background-color: white;
+  border-radius: 30px;
+  padding: 0 20px;
+  max-width: 50%;
+  box-shadow: rgba(100, 100, 100, 0.2) 0px 0px 29px 0px;
+  color: rgb(100, 100, 100);
+}
+
+.current-time {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.current-location {
+  font-size: 13px;
+}
+
+.current-temps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(86, 158, 124);
+}
+
+.current-temps-text {
+  margin-top: 10px;
+  font-size: 20px;
+}
+
+.current-temps-data {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.maxmin-temps {
+  margin-top: 10px;
+  display: flex;
+  font-size: 12px;
+  gap: 10px;
+  color: rgb(86, 158, 124);
+}
+
+.humidity-windspeed {
+  display: flex;
+  font-size: 12px;
+  gap: 10px;
+  color: rgb(86, 158, 124);
+}
+
+.rain {
+  font-weight: bold;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  max-width: 230px;
+  text-align: center;
+}

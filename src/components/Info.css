@@ -1,0 +1,11 @@
+.button-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.button-section button {
+  padding: 30px 20px;
+  font-size: 20px;
+  /* 위아래 12px, 좌우 20px 여백 */
+}
