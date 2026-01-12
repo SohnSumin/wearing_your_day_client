@@ -1,12 +1,41 @@
-# React + Vite
+# 🧥 날씨 기반 맞춤형 코디 추천 서비스
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+사용자의 현재 위치 날씨를 실시간으로 파악하고, 개인의 옷장 데이터를 바탕으로 상황에 맞는 최적의 착장을 제안하는 웹 애플리케이션입니다.
 
-Currently, two official plugins are available:
+## 🛠 주요 기능
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 1. 실시간 날씨 데이터 연동
 
-## Expanding the ESLint configuration
+- 공공데이터포털(기상청) API를 사용하여 현재 기온, 습도, 풍속 정보를 실시간으로 출력합니다.
+- 당일 최고 기온과 최저 기온을 분석하여 외출 준비에 필요한 정보를 제공합니다.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. 사용자 맞춤형 관리
+
+- 개인별 선호 스타일(포멀, 캐주얼, 스트릿 등)과 신체 정보를 포함한 회원가입 기능을 제공합니다.
+- Context API와 LocalStorage를 활용해 로그인 상태 및 사용자 정보를 관리합니다.
+
+### 3. 지능형 의류 추천 알고리즘
+
+- **상황별 매칭**: 데이트, 출근, 운동 등 사용자가 선택한 상황에 적합한 스타일을 필터링합니다.
+- **기온별 계절 반영**: 실시간 기온을 바탕으로 현재 계절(봄, 여름, 가을, 겨울)에 맞는 옷을 선별합니다.
+- **카테고리별 제안**: 보유 중인 옷 중에서 상의, 하의, 아우터, 신발을 조합하여 랜덤으로 추천 결과를 보여줍니다.
+
+### 4. 마이 클로젯(My Closet)
+
+- 등록된 의류의 이미지, 브랜드, 사이즈, 계절감 등을 카드 형태로 한눈에 확인할 수 있습니다.
+
+---
+
+## 📂 컴포넌트 구조
+
+- `Weather.jsx`: 기상청 API 연동 및 날씨 정보 렌더링
+- `Recommand.jsx`: 온도 및 상황 데이터 기반 추천 로직 처리
+- `RegisterComp.jsx` / `LoginComp.jsx`: 사용자 가입 및 인증 관리
+- `ClothingItemCard.jsx`: 개별 의류 아이템의 상세 정보 표시
+- `RecommandationResult.jsx`: 최종 추천 코디 조합 출력
+
+## 🚀 기술 스택
+
+- **Framework**: React
+- **Library**: Axios (API 통신), React Router (페이지 이동)
+- **State**: Context API (사용자 데이터 전역 관리)
